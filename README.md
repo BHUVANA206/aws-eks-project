@@ -1,4 +1,4 @@
-AWS Infrastructure Automation and EKS Deployment using Terraform
+##AWS Infrastructure Automation and EKS Deployment using Terraform
 Project Overview
 This project automates the provisioning of AWS cloud infrastructure using Terraform and deploys a sample application on an Amazon EKS cluster.
 
